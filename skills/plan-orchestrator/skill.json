@@ -2,7 +2,7 @@
   "id": "plan-orchestrator",
   "name": "Plan Orchestrator",
   "version": "1.0.0",
-  "description": "Plans multi-étapes avec delegate_to_agent, success_check, logs JSONL et revue en deux passes.",
+  "description": "Build multi-step plans with delegation, success checks, JSONL logs, and two-pass review.",
   "author": "Akasha",
   "category": "development",
   "tags": ["planning", "subagent", "delegate", "orchestration"],

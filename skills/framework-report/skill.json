@@ -2,7 +2,7 @@
   "id": "framework-report",
   "name": "Framework Report",
   "version": "1.0.0",
-  "description": "Rapport stratégique en 2 phases (cadre MECE/SWOT + livrable concis).",
+  "description": "Prepare a concise strategic report using a framework such as SWOT or MECE.",
   "author": "Akasha",
   "category": "research",
   "tags": ["consulting", "strategy", "report", "framework"],

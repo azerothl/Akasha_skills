@@ -2,7 +2,7 @@
   "id": "batch-processing",
   "name": "Batch Processing",
   "version": "1.0.0",
-  "description": "Appliquer la même modification à de nombreux fichiers de façon contrôlée.",
+  "description": "Apply the same change to many files with review and validation steps.",
   "author": "Akasha",
   "category": "development",
   "tags": ["batch", "refactor", "bulk", "files"],

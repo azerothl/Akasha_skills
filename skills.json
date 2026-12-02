@@ -3,7 +3,7 @@
     "id": "api-spec-consumer",
     "name": "API Spec Consumer",
     "version": "1.1.0",
-    "description": "OpenAPI : synthèse, exemples curl et débogage REST/GraphQL.",
+    "description": "Summarize OpenAPI specs, write curl examples, and debug REST or GraphQL requests.",
     "inspired_by": [
       "NousResearch/hermes-agent/optional-skills/software-development/rest-graphql-debug"
     ],
@@ -25,7 +25,7 @@
     "id": "architecture-atlas",
     "name": "Architecture Atlas",
     "version": "1.0.0",
-    "description": "Wiki architecture avec diagrammes Mermaid ancrés dans le code réel.",
+    "description": "Build an architecture wiki with Mermaid diagrams based on the codebase.",
     "author": "Akasha",
     "category": "development",
     "tags": [
@@ -46,7 +46,7 @@
     "id": "batch-processing",
     "name": "Batch Processing",
     "version": "1.0.0",
-    "description": "Appliquer la même modification à de nombreux fichiers de façon contrôlée.",
+    "description": "Apply the same change to many files with review and validation steps.",
     "author": "Akasha",
     "category": "development",
     "tags": [
@@ -101,7 +101,7 @@
     "id": "chart-picker",
     "name": "Chart Picker",
     "version": "1.0.0",
-    "description": "Choisir le type de graphique adapté et config optionnelle (AntV).",
+    "description": "Choose a chart type and optionally generate an AntV configuration.",
     "author": "Akasha",
     "category": "design",
     "tags": [
@@ -141,7 +141,7 @@
     "id": "code-simplify",
     "name": "Code Simplify",
     "version": "1.0.0",
-    "description": "Simplifier le code sans changer le comportement observable.",
+    "description": "Simplify code while preserving its observable behavior.",
     "author": "Akasha",
     "category": "development",
     "tags": [
@@ -158,7 +158,7 @@
     "id": "container-ops",
     "name": "Container Ops",
     "version": "1.0.0",
-    "description": "Docker et run_in_container — logs, compose, builds sécurisés.",
+    "description": "Inspect Docker logs, work with Compose, and run scoped container builds.",
     "author": "Akasha",
     "category": "development",
     "tags": [
@@ -235,7 +235,7 @@
     "id": "debug-akasha",
     "name": "Debug Akasha",
     "version": "1.0.0",
-    "description": "Diagnostiquer daemon, CLI, config et tools_policy Akasha.",
+    "description": "Diagnose the Akasha daemon, CLI, configuration, and tools policy.",
     "author": "Akasha",
     "category": "utility",
     "tags": [
@@ -273,7 +273,7 @@
     "id": "diagram-spec",
     "name": "Diagram Spec",
     "version": "1.0.0",
-    "description": "Diagrammes Mermaid légers pour idées et flux — complète architecture-atlas.",
+    "description": "Describe ideas and workflows with compact Mermaid diagrams.",
     "author": "Akasha",
     "category": "design",
     "tags": [
@@ -294,7 +294,7 @@
     "id": "evidence-synthesis",
     "name": "Evidence Synthesis",
     "version": "1.0.0",
-    "description": "Synthèse bibliographique légère (~20 papiers) via arXiv et résumés séquentiels.",
+    "description": "Synthesize a small set of research papers using arXiv and sequential summaries.",
     "author": "Akasha",
     "category": "research",
     "tags": [
@@ -334,7 +334,7 @@
     "id": "framework-report",
     "name": "Framework Report",
     "version": "1.0.0",
-    "description": "Rapport stratégique en 2 phases (cadre MECE/SWOT + livrable concis).",
+    "description": "Prepare a concise strategic report using a framework such as SWOT or MECE.",
     "author": "Akasha",
     "category": "research",
     "tags": [
@@ -355,7 +355,7 @@
     "id": "frontend-patterns",
     "name": "Frontend Patterns",
     "version": "1.0.0",
-    "description": "Patterns React, Tailwind et shadcn pour akasha-ui et Code Studio.",
+    "description": "Apply React, Tailwind, and shadcn patterns in Akasha UI and Code Studio.",
     "author": "Akasha",
     "category": "design",
     "tags": [
@@ -414,7 +414,7 @@
     "id": "interface-review",
     "name": "Interface Review",
     "version": "1.0.0",
-    "description": "Audit UI/UX et accessibilité (checklist P0–P3, scénarios adversariaux) pour akasha-ui et Code Studio.",
+    "description": "Review usability and accessibility in Akasha UI and Code Studio, with prioritized findings.",
     "author": "Akasha",
     "category": "design",
     "tags": [
@@ -476,7 +476,7 @@
     "id": "memory-hygiene",
     "name": "Memory Hygiene",
     "version": "1.0.0",
-    "description": "Nettoyer et organiser la mémoire agent (doublons, obsolescence).",
+    "description": "Organize agent memory and identify duplicates or stale entries.",
     "author": "Akasha",
     "category": "productivity",
     "tags": [
@@ -493,7 +493,7 @@
     "id": "paper-critique",
     "name": "Paper Critique",
     "version": "1.0.0",
-    "description": "Grille de relecture académique (méthodologie, forces, faiblesses) pour un article.",
+    "description": "Review a research paper’s methodology, strengths, and limitations.",
     "author": "Akasha",
     "category": "research",
     "tags": [
@@ -514,7 +514,7 @@
     "id": "plan-orchestrator",
     "name": "Plan Orchestrator",
     "version": "1.0.0",
-    "description": "Plans multi-étapes avec delegate_to_agent, success_check, logs JSONL et revue en deux passes.",
+    "description": "Build multi-step plans with delegation, success checks, JSONL logs, and two-pass review.",
     "author": "Akasha",
     "category": "development",
     "tags": [
@@ -574,7 +574,7 @@
     "id": "repo-docs",
     "name": "Repo Docs",
     "version": "1.0.0",
-    "description": "Générer README, doc API et docstrings à partir du code — complète changelog-releaser.",
+    "description": "Generate READMEs, API documentation, and docstrings from code.",
     "author": "Akasha",
     "category": "development",
     "tags": [
@@ -595,7 +595,7 @@
     "id": "repo-intelligence",
     "name": "Repo Intelligence",
     "version": "1.0.0",
-    "description": "Rapport d'analyse OSS GitHub (santé, structure, écosystème) avec Mermaid.",
+    "description": "Analyze a GitHub open-source project’s structure, activity, and ecosystem.",
     "author": "Akasha",
     "category": "research",
     "tags": [
@@ -653,7 +653,7 @@
     "id": "skill-authoring",
     "name": "Skill Authoring",
     "version": "1.1.0",
-    "description": "Guide pour créer des skills Akasha (SKILL.md, skill.json, evals et galerie).",
+    "description": "Create Akasha skills, define metadata and evaluations, and prepare them for the catalog.",
     "author": "Akasha",
     "category": "utility",
     "tags": [
@@ -674,7 +674,7 @@
     "id": "skill-discovery",
     "name": "Skill Discovery",
     "version": "1.0.0",
-    "description": "Parcourir la galerie Akasha_skills, comparer par catégorie/tags et installer via install_skill.",
+    "description": "Browse, compare, and install skills from the Akasha skills catalog.",
     "author": "Akasha",
     "category": "utility",
     "tags": [
@@ -696,7 +696,7 @@
     "id": "spreadsheet-author",
     "name": "Spreadsheet Author",
     "version": "1.0.0",
-    "description": "Créer tableurs structurés (XLSX/CSV, formules) — catégorie finance.",
+    "description": "Create structured XLSX or CSV workbooks with formulas and tables.",
     "author": "Akasha",
     "category": "finance",
     "tags": [
@@ -755,7 +755,7 @@
     "id": "tabular-insights",
     "name": "Tabular Insights",
     "version": "1.0.0",
-    "description": "Analyser CSV/XLSX (inspect, résumé, SQL) via analyze_table ou script DuckDB.",
+    "description": "Inspect, summarize, and query CSV or XLSX data with table tools or DuckDB.",
     "author": "Akasha",
     "category": "research",
     "tags": [
@@ -777,7 +777,7 @@
     "id": "token-workspace",
     "name": "Token Workspace",
     "version": "1.0.0",
-    "description": "Tokens design 3 couches (primitive, sémantique, composant) avec template JSON.",
+    "description": "Organize design tokens into primitive, semantic, and component layers.",
     "author": "Akasha",
     "category": "design",
     "tags": [
@@ -798,7 +798,7 @@
     "id": "web-researcher",
     "name": "Web Researcher",
     "version": "2.0.0",
-    "description": "Recherche web en quatre phases (découverte, lecture, validation, synthèse) avec sources citées et OSINT public léger.",
+    "description": "Find, read, and verify web sources, then synthesize the findings with citations.",
     "author": "Akasha",
     "category": "research",
     "tags": [

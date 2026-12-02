@@ -2,7 +2,7 @@
   "id": "spreadsheet-author",
   "name": "Spreadsheet Author",
   "version": "1.0.0",
-  "description": "Créer tableurs structurés (XLSX/CSV, formules) — catégorie finance.",
+  "description": "Create structured XLSX or CSV workbooks with formulas and tables.",
   "author": "Akasha",
   "category": "finance",
   "tags": ["excel", "xlsx", "spreadsheet", "finance"],

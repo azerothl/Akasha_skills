@@ -2,7 +2,7 @@
   "id": "memory-hygiene",
   "name": "Memory Hygiene",
   "version": "1.0.0",
-  "description": "Nettoyer et organiser la mémoire agent (doublons, obsolescence).",
+  "description": "Organize agent memory and identify duplicates or stale entries.",
   "author": "Akasha",
   "category": "productivity",
   "tags": ["memory", "cleanup", "hygiene"],
