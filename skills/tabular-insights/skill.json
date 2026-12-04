@@ -2,7 +2,7 @@
   "id": "tabular-insights",
   "name": "Tabular Insights",
   "version": "1.0.0",
-  "description": "Analyser CSV/XLSX (inspect, résumé, SQL) via analyze_table ou script DuckDB.",
+  "description": "Inspect, summarize, and query CSV or XLSX data with table tools or DuckDB.",
   "author": "Akasha",
   "category": "research",
   "tags": ["csv", "xlsx", "data", "duckdb", "analytics"],

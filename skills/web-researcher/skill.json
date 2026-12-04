@@ -2,7 +2,7 @@
   "id": "web-researcher",
   "name": "Web Researcher",
   "version": "2.0.0",
-  "description": "Recherche web en quatre phases (découverte, lecture, validation, synthèse) avec sources citées et OSINT public léger.",
+  "description": "Find, read, and verify web sources, then synthesize the findings with citations.",
   "author": "Akasha",
   "category": "research",
   "tags": ["web", "search", "research", "fact-check", "osint", "synthesis"],

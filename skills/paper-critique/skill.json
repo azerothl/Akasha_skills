@@ -2,7 +2,7 @@
   "id": "paper-critique",
   "name": "Paper Critique",
   "version": "1.0.0",
-  "description": "Grille de relecture académique (méthodologie, forces, faiblesses) pour un article.",
+  "description": "Review a research paper’s methodology, strengths, and limitations.",
   "author": "Akasha",
   "category": "research",
   "tags": ["academic", "peer-review", "paper", "research"],

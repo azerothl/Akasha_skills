@@ -2,7 +2,7 @@
   "id": "container-ops",
   "name": "Container Ops",
   "version": "1.0.0",
-  "description": "Docker et run_in_container — logs, compose, builds sécurisés.",
+  "description": "Inspect Docker logs, work with Compose, and run scoped container builds.",
   "author": "Akasha",
   "category": "development",
   "tags": ["docker", "container", "devops", "compose"],

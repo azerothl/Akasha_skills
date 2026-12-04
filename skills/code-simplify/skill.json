@@ -2,7 +2,7 @@
   "id": "code-simplify",
   "name": "Code Simplify",
   "version": "1.0.0",
-  "description": "Simplifier le code sans changer le comportement observable.",
+  "description": "Simplify code while preserving its observable behavior.",
   "author": "Akasha",
   "category": "development",
   "tags": ["refactor", "simplify", "cleanup"],
