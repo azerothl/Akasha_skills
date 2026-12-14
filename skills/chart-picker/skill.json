@@ -2,7 +2,7 @@
   "id": "chart-picker",
   "name": "Chart Picker",
   "version": "1.0.0",
-  "description": "Choisir le type de graphique adapté et config optionnelle (AntV).",
+  "description": "Choose a chart type and optionally generate an AntV configuration.",
   "author": "Akasha",
   "category": "design",
   "tags": ["chart", "visualization", "data", "antv"],

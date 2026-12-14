@@ -1,8 +1,8 @@
 # SKILL.md frontmatter profile (Akasha ↔ akasha-os)
 
-**Status:** Locked **2026-09-25** (Loïc) — **LOCK A**: two products, **content convention only**.
+**Status:** Shared content convention, adopted on 2026-09-25 in [akasha-os ADR 0008](https://github.com/azerothl/akasha-os/blob/main/adr/0008-shared-skill-frontmatter-profile.md).
 
-This document freezes the **common skill frontmatter profile** shared between [Akasha](https://github.com/azerothl/Akasha_app) and **akasha-os**. It does not define a unified runtime, loader, or publish pipeline.
+This document freezes the **common skill frontmatter profile** shared between [Akasha](https://github.com/azerothl/Akasha) and **akasha-os**. It does not define a unified runtime, loader, or publish pipeline.
 
 ## Principles
 
@@ -19,7 +19,7 @@ Skills in this repository remain **recipes for agents**: `SKILL.md` is the sourc
 
 ## Common fields (portable)
 
-These fields are safe to use in any skill intended to be readable by either product (or third-party Agent Skills tooling).
+These are the authoring rules for the two Akasha products. The loaders do not necessarily consume every field, and other Agent Skills clients may impose additional constraints.
 
 | Field | Required | Type | Notes |
 |-------|----------|------|-------|
@@ -39,12 +39,12 @@ license: MIT
 ---
 ```
 
-### `name` (identifier)
+### Name identifier
 
 - **Same value** as the parent directory id: `skills/<name>/SKILL.md` in this repo; akasha-os uses `var/skills/<name>/` (or the host’s equivalent skills root).
 - **Pattern:** `[a-z][a-z0-9-]{1,32}` — lowercase letters, digits, and hyphens only; **2–33 characters**; must **start with a letter** (not a digit or hyphen).
 
-### `runtime` (catalogue filter)
+### Runtime catalogue filter
 
 - **Type:** YAML **sequence** only. Do **not** use a bare string, the token `both`, or any value outside the allowed set.
 - **Allowed list items (only):** `akasha` | `akasha-os`
@@ -80,14 +80,15 @@ akasha-os loaders **ignore** these keys (Akasha may use them):
 
 Existing Akasha-only keys in the wild (e.g. `tool_ref`, `agents`) remain valid; they are **not** in the portable intersection until both products adopt them.
 
-## Loader behaviour (normative for authors)
+## What each loader actually reads
 
-1. Parse YAML between the first pair of `---` delimiters.
-2. Require `name` and `description` for discovery/routing.
-3. Do **not** fail on unknown top-level keys.
-4. Do **not** require product extension keys for skills that target only one runtime.
+Start the file with `---` on its own line. Keep the whole file within 64 KiB, use valid YAML, close it with a second `---`, then write the instructions as Markdown. Include the routing hint in `description` even if you also set `when_to_use`.
 
-## Example: common + both product extensions
+- The [Akasha daemon](https://github.com/azerothl/Akasha/blob/main/crates/akasha-daemon/src/skills.rs) reads `name`, `description`, `tool_ref`, `agents` and `metadata`. It does not use `runtime` to decide whether to load a recipe. The portable naming rule above is intentionally narrower than its local validation.
+- The [Preview agent](https://github.com/azerothl/akasha-os/blob/main/crates/aos-agent/src/skills.rs) reads `name`, `description`, `when_to_use`, `tools` and `required_caps`. Its fallback to a directory name or the first line of the body does not make missing frontmatter portable.
+- The [Preview platform store](https://github.com/azerothl/akasha-os/blob/main/crates/aos-platform/src/skill.rs) reads `skill.yaml` for descriptions when present. For a Markdown-only install, the store can report just the folder name and first line of the body, even though the agent reads the frontmatter. Catalogue installation checks requested capabilities separately. Neither a runtime label nor a tool name grants a permission.
+
+## Worked example
 
 Illustrative only — not a real skill in this repo:
 
@@ -125,7 +126,7 @@ metadata:
 | `SKILL.md` frontmatter | Agent discovery, routing, cross-product portable metadata. |
 | `skill.json` | Akasha_skills **gallery** index (`id`, `version`, `tags`, `install_url`, …). |
 
-Keep `name` / `description` aligned with `skill.json` where both exist. Versioning discipline: [EVALS_AND_VERSIONING.md](EVALS_AND_VERSIONING.md).
+Match the frontmatter `name` to the gallery `id` and folder, not the gallery display `name`. Keep the two descriptions consistent. Versioning discipline: [EVALS_AND_VERSIONING.md](EVALS_AND_VERSIONING.md).
 
 ## What this repo does *not* do
 

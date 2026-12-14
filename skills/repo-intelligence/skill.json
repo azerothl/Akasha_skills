@@ -2,7 +2,7 @@
   "id": "repo-intelligence",
   "name": "Repo Intelligence",
   "version": "1.0.0",
-  "description": "Rapport d'analyse OSS GitHub (santé, structure, écosystème) avec Mermaid.",
+  "description": "Analyze a GitHub open-source project’s structure, activity, and ecosystem.",
   "author": "Akasha",
   "category": "research",
   "tags": ["github", "oss", "repository", "analysis", "open-source"],

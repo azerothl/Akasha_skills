@@ -2,7 +2,7 @@
   "id": "token-workspace",
   "name": "Token Workspace",
   "version": "1.0.0",
-  "description": "Tokens design 3 couches (primitive, sémantique, composant) avec template JSON.",
+  "description": "Organize design tokens into primitive, semantic, and component layers.",
   "author": "Akasha",
   "category": "design",
   "tags": ["design-system", "tokens", "css", "theme"],

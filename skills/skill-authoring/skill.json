@@ -2,7 +2,7 @@
   "id": "skill-authoring",
   "name": "Skill Authoring",
   "version": "1.1.0",
-  "description": "Guide pour créer des skills Akasha (SKILL.md, skill.json, evals et galerie).",
+  "description": "Create Akasha skills, define metadata and evaluations, and prepare them for the catalog.",
   "author": "Akasha",
   "category": "utility",
   "tags": ["skills", "authoring", "agentskills", "meta"],

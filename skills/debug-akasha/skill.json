@@ -2,7 +2,7 @@
   "id": "debug-akasha",
   "name": "Debug Akasha",
   "version": "1.0.0",
-  "description": "Diagnostiquer daemon, CLI, config et tools_policy Akasha.",
+  "description": "Diagnose the Akasha daemon, CLI, configuration, and tools policy.",
   "author": "Akasha",
   "category": "utility",
   "tags": ["akasha", "debug", "daemon", "troubleshooting"],

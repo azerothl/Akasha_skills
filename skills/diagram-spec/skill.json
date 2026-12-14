@@ -2,7 +2,7 @@
   "id": "diagram-spec",
   "name": "Diagram Spec",
   "version": "1.0.0",
-  "description": "Diagrammes Mermaid légers pour idées et flux — complète architecture-atlas.",
+  "description": "Describe ideas and workflows with compact Mermaid diagrams.",
   "author": "Akasha",
   "category": "design",
   "tags": ["mermaid", "diagram", "architecture", "flowchart"],

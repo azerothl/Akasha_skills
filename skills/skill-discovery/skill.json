@@ -2,7 +2,7 @@
   "id": "skill-discovery",
   "name": "Skill Discovery",
   "version": "1.0.0",
-  "description": "Parcourir la galerie Akasha_skills, comparer par catégorie/tags et installer via install_skill.",
+  "description": "Browse, compare, and install skills from the Akasha skills catalog.",
   "author": "Akasha",
   "category": "utility",
   "tags": ["skills", "gallery", "install", "catalog", "discovery"],

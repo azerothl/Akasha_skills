@@ -2,7 +2,7 @@
   "id": "api-spec-consumer",
   "name": "API Spec Consumer",
   "version": "1.1.0",
-  "description": "OpenAPI : synthèse, exemples curl et débogage REST/GraphQL.",
+  "description": "Summarize OpenAPI specs, write curl examples, and debug REST or GraphQL requests.",
   "inspired_by": ["NousResearch/hermes-agent/optional-skills/software-development/rest-graphql-debug"],
   "author": "Akasha",
   "category": "utility",

@@ -2,7 +2,7 @@
   "id": "repo-docs",
   "name": "Repo Docs",
   "version": "1.0.0",
-  "description": "Générer README, doc API et docstrings à partir du code — complète changelog-releaser.",
+  "description": "Generate READMEs, API documentation, and docstrings from code.",
   "author": "Akasha",
   "category": "development",
   "tags": ["documentation", "readme", "api", "docstrings"],

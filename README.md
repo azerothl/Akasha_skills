@@ -1,6 +1,6 @@
 # Akasha Skills
 
-Skills library for autonomous agents (specifically made for [Akasha](https://github.com/azerothl/Akasha_app)).
+Skills library for autonomous agents (specifically made for [Akasha](https://github.com/azerothl/Akasha)).
 
 📦 **Browse skills:** [https://azerothl.github.io/Akasha_skills](https://azerothl.github.io/Akasha_skills)
 
@@ -81,7 +81,7 @@ This keeps skills compatible across daemon, TUI, Tauri UI, and Code Studio as ev
 
 Skills are **recipes**: one folder, one `SKILL.md` with YAML frontmatter and a markdown body. If you want to create a skill for your own use (e.g. hosted elsewhere or only in your `data_dir`), the Akasha daemon only needs a valid **SKILL.md**.
 
-**Cross-product frontmatter (Akasha ↔ akasha-os):** portable fields and product-specific keys in the same file, ignore-unknown loaders — see **[FRONTMATTER.md](FRONTMATTER.md)** (LOCK A, 2026-09-25). No unified loader or dual-publish in this repo.
+**Cross-product frontmatter (Akasha ↔ akasha-os):** see **[FRONTMATTER.md](FRONTMATTER.md)** for the shared authoring rules and the fields each loader actually reads. The recipe is portable; permissions and installation are not.
 
 ### Required file: SKILL.md
 
@@ -148,7 +148,7 @@ See **[EVALS_AND_VERSIONING.md](EVALS_AND_VERSIONING.md)** for semver discipline
 
 ## Frontmatter convention (Akasha ↔ akasha-os)
 
-See **[FRONTMATTER.md](FRONTMATTER.md)** for the locked common profile (`name`, `description`, …), ignore-unknown loader rule, and examples with Akasha vs akasha-os keys in one `SKILL.md`.
+The [worked example](FRONTMATTER.md#worked-example) combines metadata for both runtimes. Use the same identifier for the folder, the frontmatter `name` and the gallery `id`.
 
 ## CI / Automation
 

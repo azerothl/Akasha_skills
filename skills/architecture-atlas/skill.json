@@ -2,7 +2,7 @@
   "id": "architecture-atlas",
   "name": "Architecture Atlas",
   "version": "1.0.0",
-  "description": "Wiki architecture avec diagrammes Mermaid ancrés dans le code réel.",
+  "description": "Build an architecture wiki with Mermaid diagrams based on the codebase.",
   "author": "Akasha",
   "category": "development",
   "tags": ["architecture", "mermaid", "wiki", "diagrams"],

@@ -2,7 +2,7 @@
   "id": "frontend-patterns",
   "name": "Frontend Patterns",
   "version": "1.0.0",
-  "description": "Patterns React, Tailwind et shadcn pour akasha-ui et Code Studio.",
+  "description": "Apply React, Tailwind, and shadcn patterns in Akasha UI and Code Studio.",
   "author": "Akasha",
   "category": "design",
   "tags": ["react", "tailwind", "shadcn", "frontend", "ui"],

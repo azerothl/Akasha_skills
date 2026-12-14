@@ -2,7 +2,7 @@
   "id": "evidence-synthesis",
   "name": "Evidence Synthesis",
   "version": "1.0.0",
-  "description": "Synthèse bibliographique légère (~20 papiers) via arXiv et résumés séquentiels.",
+  "description": "Synthesize a small set of research papers using arXiv and sequential summaries.",
   "author": "Akasha",
   "category": "research",
   "tags": ["arxiv", "literature", "research", "papers", "synthesis"],
